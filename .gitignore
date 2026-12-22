@@ -4,6 +4,7 @@ Listings/
 DebugConfig/
 *.uvoptx
 *.uvguix
+*.uvguix.*
 *.axf
 *.o
 *.crf
